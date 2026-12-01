@@ -9,7 +9,7 @@ FROM rust:1.99.1-slim-bookworm@sha256:24707e70a4f1e23d9a7b25202ec43126d28a52294b
 RUN cargo install --locked --bin boringtun --version =0.4.0 boringtun
 
 # runtime image: wireguard and network tools
-FROM debian:bookworm-slim@sha256:99c0b25c46d0214d5a2091092e7908907dcaecd6a962cde0ac700acee222b6f3
+FROM debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends wireguard-tools iproute2 iputils-ping bash vim net-tools procps && \
