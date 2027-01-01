@@ -4,7 +4,7 @@
 # https://github.com/fedbiomed/fedbiomed/blob/v6.4.1/envs/vpn/docker/base/build_files/Dockerfile
 
 # temporary builder image for boringtun (userspace implementation of wireguard)
-FROM rust:1.99.1-slim-bookworm@sha256:24707e70a4f1e23d9a7b25202ec43126d28a52294b96aad5c670df1fd1f1d400 AS builder
+FROM rust:1.100.1-slim-bookworm@sha256:47145dcd375f5f2a29b245a79009b5a341c6001cf42e9bff5f5e5ab9f4abf16a AS builder
 
 RUN cargo install --locked --bin boringtun --version =0.4.0 boringtun
 
